@@ -204,3 +204,140 @@ h1 {
     color: #302936;
     font-size: 13px;
 }
+
+/* Titulo dos projetos */
+.titulo-projetos {
+    font-size: 25px;
+    color: #292929;
+    margin: 30px 0 20px;
+}
+
+/* Grade dos projetos */
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Cartao */
+.cartao-projeto {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cartao-projeto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Imagem */
+.imagem-projeto {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Conteudo */
+.conteudo-projeto {
+    padding: 20px;
+}
+
+.conteudo-projeto h3 {
+    font-size: 20px;
+    color: #292929;
+    margin: 0 0 12px;
+}
+
+.conteudo-projeto p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+    min-height: 65px;
+    margin-bottom: 18px;
+}
+
+/* Tecnologias */
+.tecnologias {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.tecnologias span {
+    padding: 6px 11px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.html {
+    background-color: #ffe5d8;
+    color: #e44d26;
+}
+
+.css {
+    background-color: #dcecff;
+    color: #264de4;
+}
+
+.javascript {
+    background-color: #fff4bd;
+    color: #806600;
+}
+
+/* Botoes */
+.botoes-projeto {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.botoes-projeto a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    padding: 11px 14px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+
+.botao-ver {
+    background-color: #ffd43b;
+    color: #292929;
+}
+
+.botao-ver:hover {
+    background-color: #d1aa0d;
+}
+
+/* Botao GitHub */
+.botao-github {
+    background-color: #e7e7e7;
+    color: #ffffff;
+}
+
+.botao-github:hover {
+    background-color: #8b8585;
+}
+
+/* Ajuste para celular */
+@media (max-width: 650px) {
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-projeto {
+        height: 200px;
+    }
+}
